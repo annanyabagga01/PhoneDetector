@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Professional Real-time AI Phone Detector using TensorFlow.js. Secure your environment with instant phone detection alerts.">
+    <meta name="theme-color" content="#0f172a">
+    <title>AI Phone Detector Pro | Security Guard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <span class="pulse-icon"></span>
+                <h1>AI Phone Detector</h1>
+            </div>
+            <p class="subtitle">Real-time object detection with TensorFlow.js</p>
+        </header>
+
+        <main>
+            <div class="video-card">
+                <div class="status-badge" id="status-badge">Initializing AI...</div>
+                <div class="video-container">
+                    <video id="webcam" autoplay muted playsinline></video>
+                    <canvas id="canvas"></canvas>
+
+                    <div id="warning-overlay" class="warning-overlay hidden">
+                        <div class="warning-content">
+                            <div class="warning-icon">⚠️</div>
+                            <h2>PHONE DETECTED!</h2>
+                            <p>Please keep your device away for security.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="start-btn" class="primary-btn">Start Camera</button>
+                    <div class="status-group">
+                        <div class="info-tag">Status: <span id="detection-state">OFFLINE</span></div>
+                        <div class="info-tag">Motion: <span id="motion-state">IDLE</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="instructions">
+                <h3>How it works</h3>
+                <div class="steps">
+                    <div class="step">
+                        <span class="number">1</span>
+                        <p>Allow camera access when prompted.</p>
+                    </div>
+                    <div class="step">
+                        <span class="number">2</span>
+                        <p>Wait for the AI model to load (approx. 5-10MB).</p>
+                    </div>
+                    <div class="step">
+                        <span class="number">3</span>
+                        <p>Bring a phone into view to trigger the warning.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 AI Guard Pro | Built with TensorFlow.js</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

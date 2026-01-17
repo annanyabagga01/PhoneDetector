@@ -1,0 +1,16 @@
+{
+    "name": "camera-phone-detector",
+    "version": "1.0.0",
+    "description": "AI-powered phone detector using TensorFlow.js",
+    "main": "index.html",
+    "scripts": {
+        "start": "python -m http.server 3000"
+    },
+    "keywords": [
+        "ai",
+        "tensorflowjs",
+        "object-detection"
+    ],
+    "author": "",
+    "license": "ISC"
+}
